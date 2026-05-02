@@ -1,0 +1,37 @@
+🧠 Flutter Basics Summary
+
+1. Flutter app structure
+Every Flutter app starts from main()
+runApp() launches the app
+The app always starts from a root widget
+
+2. Widgets
+A Widget is the basic building block of UI
+Everything in Flutter UI is a widget (Text, Button, Layouts, Pages)
+Widgets form a tree structure
+
+3. Inheritance in Flutter
+class MyApp extends StatelessWidget
+MyApp is a custom widget
+It inherits rules from StatelessWidget
+It must implement build()
+
+4. build() method
+Used to describe what UI should look like
+Returns widgets (UI structure)
+Called whenever Flutter needs to render UI
+
+5. @override
+Means you are replacing a parent class method
+Ensures you correctly implement inherited rules
+
+6. BuildContext
+Represents the position of a widget in the UI tree
+Used to access theme, navigation, and parent data
+
+7. const keyword
+Creates immutable (unchanging) widget instances
+Improves performance by avoiding unnecessary rebuilds
+🚀 Core idea you learned
+
+Flutter UI = a tree of widgets, built using classes that follow rules from parent widget types.
